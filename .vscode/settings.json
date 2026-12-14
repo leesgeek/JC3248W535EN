@@ -1,4 +1,13 @@
 {
-    "idf.portWin": "COM8",
-    "idf.flashType": "UART"
+    "idf.flashType": "UART",
+    "idf.port": "COM8",
+    "idf.currentSetup": "D:\\Tools\\ESP-IDF\\.espressif\\v6.0.3\\esp-idf",
+    "idf.launchMonitorOnDebugSession": false,
+    "idf.buildPath": ".pio/build/LVGL-320-480",
+    "clangd.path": "C:\\Espressif\\tools\\esp-clang\\esp-20.1.1_20250829\\esp-clang\\bin\\clangd.exe",
+    "clangd.arguments": [
+      "--background-index",
+      "--query-driver=**",
+      "--compile-commands-dir=d:\\Dev\\PlatformIO\\projects\\JC3248W535EN\\.pio\\build\\LVGL-320-480"
+    ]
 }

@@ -36,7 +36,7 @@ static const char *TAG = "DEMO_LVGL";
  */
 #include <demos/lv_demos.h>
 #include <examples/lv_examples.h>
-//#include "display_color_test.h"
+#include "display_color_test.h"
 
 void setup()
 {
@@ -105,8 +105,8 @@ void setup()
    * This helps verifying PSRAM / display color ordering.
    */
   lv_demo_widgets();
-  //display_color_test_create();
-  //     lv_demo_benchmark();
+  // display_color_test_create();
+  // lv_demo_benchmark();
   // lv_demo_music();
   // lv_demo_stress();
 
